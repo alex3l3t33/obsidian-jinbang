@@ -1,5 +1,5 @@
 > [!golden] 金榜 Golden list
-> Today’s sample sessions · 步步高升 · Rise step by step
+> Today’s sample sessions · 步步高升 · Rise through the ranks
 >
 > | Task 任务 | Lanterns 灯 | Rank 功名 | Seal 印 |
 > | :--- | :--- | :--- | :---: |

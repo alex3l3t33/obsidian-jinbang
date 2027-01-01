@@ -25,12 +25,12 @@ Paste these lines into a note and switch to Reading view.
 > [!chengyu] 马到成功
 > *mǎ dào chéng gōng*
 >
-> Success is coming.
+> May success come swiftly!
 ```
 
 [First steps](./examples/First%20steps.md) shows the whole note. Pick another expression from [60 sayings](./examples/Chinese%20sayings.md) for a morning reminder or a study group.
 
-![First steps in Obsidian Reading view](./screenshots/first-steps.png)
+![A study note in Obsidian Reading view](./screenshots/ceremonial-note.png)
 
 ## Give a page a little ceremony
 
@@ -51,7 +51,7 @@ The table is ordinary Markdown. Edit it directly, or use [Jinbang Focus](https:/
 2. Place both files in `.obsidian/themes/Jinbang/` inside your vault.
 3. Choose **Jinbang** in **Settings → Appearance**.
 
-Daybreak and Nightfall above are layouts made with the theme’s callouts. The First steps screenshot shows a sample vault. Colors and fonts may vary by platform.
+Daybreak and Nightfall above are layouts made with the theme’s callouts. The ceremonial note screenshot shows a sample vault. Colors and fonts may vary by platform.
 
 ## License and support
 
