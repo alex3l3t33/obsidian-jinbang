@@ -2,6 +2,8 @@
 
 Jinbang is a light and dark theme for reading, writing and studying in Obsidian. A small 持之以恒 reminder in the desktop header means “keep at it, day after day.” Check a task in Reading view and a red 成 seal marks it complete.
 
+> For a fully immersive Jinbang experience, please download and enable the [**Jinbang Focus plugin**](https://community.obsidian.md/plugins/jinbang-focus). It adds the palace steward’s scroll timer, lanterns and 60 Chinese sayings with pinyin and English translations.
+
 ![Jinbang by day, with a horse, a study page and a Golden list](./screenshots/daybreak.png)
 
 ## Day and night
